@@ -4,9 +4,9 @@ README
 
 ****
 	
-|Author|果冻虾仁|
+|Author|蓝天白云|
 |---|---
-|E-mail|Jelly.K.Wang@qq.com
+|E-mail|285901364@qq.com
 
 
 ****
